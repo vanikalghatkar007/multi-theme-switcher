@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+@import "tailwindcss";
+
+/* Theme 1 */
+.theme1 {
+  font-family: sans-serif;
+  background-color: #f9f9f9;
+  color: #111;
+}
+
+/* Theme 2 */
+.theme2 {
+  font-family: serif;
+  background-color: #171e28;
+  color: #f9f9f9;
+}
+
+/* Theme 3 */
+.theme3 {
+  font-family: 'Pacifico', cursive;
+  background-color: #c7e6fe;
+  color: #4b5563;
+}
+
+/* Transition */
+body {
+  transition: all 0.5s ease;
+}
+
+/* Utility Enhancements */
+img {
+  transition: transform 0.3s ease;
+}
+
+.card:hover img {
+  transform: scale(1.05);
+}
